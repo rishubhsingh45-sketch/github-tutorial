@@ -1,5 +1,5 @@
 # The best github repo
-this is read me
+This is read me
 
 The best ways are:
 
